@@ -1,0 +1,28 @@
+{
+    "attempts": {
+        "tanishq": {
+            "python": {
+                "correct": 2,
+                "wrong": 3,
+                "unanswered": 0,
+                "score": 5,
+                "total": 20,
+                "percentage": 25.0,
+                "grade": "Fail"
+            },
+            "web": {
+                "correct": 4,
+                "wrong": 0,
+                "unanswered": 0,
+                "score": 16,
+                "total": 16,
+                "percentage": 100.0,
+                "grade": "A"
+            }
+        }
+    },
+    "failed_logins": {
+        "tanishq": 0,
+        "teacher": 0
+    }
+}
